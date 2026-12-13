@@ -22,19 +22,13 @@ Seluruh infrastruktur dijalankan menggunakan Docker Compose.
 
 
 
-1\. Mengimplementasikan klaster Hadoop dan Apache Spark menggunakan Docker Compose.
-
-2\. Melakukan ingest dataset berukuran besar ke HDFS.
-
-3\. Mengimplementasikan MapReduce pada dataset transaksi ritel fashion.
-
-4\. Melakukan preprocessing dan pembersihan data menggunakan Apache Spark.
-
-5\. Menganalisis pola penjualan dan retur menggunakan Spark SQL dan Spark DataFrame.
-
-6\. Menyimpan hasil pemrosesan menggunakan format Parquet.
-
-7\. Menghasilkan visualisasi dan wawasan bisnis berdasarkan hasil analisis.
+1. Mengimplementasikan klaster Hadoop dan Apache Spark menggunakan Docker Compose.
+2. Melakukan ingest dataset berukuran besar ke HDFS.
+3. Mengimplementasikan MapReduce pada dataset transaksi ritel fashion.
+4. Melakukan preprocessing dan pembersihan data menggunakan Apache Spark.
+5. Menganalisis pola penjualan dan retur menggunakan Spark SQL dan Spark DataFrame.
+6. Menyimpan hasil pemrosesan menggunakan format Parquet.
+7. Menghasilkan visualisasi dan wawasan bisnis berdasarkan hasil analisis.
 
 
 ## 3. Pertanyaan Bisnis
@@ -57,19 +51,13 @@ Indikator analisis:
 
 
 
-\- Jumlah baris item penjualan.
-
-\- Jumlah nota penjualan.
-
-\- Jumlah unit terjual.
-
-\- Nilai penjualan produk.
-
-\- Persentase kontribusi volume penjualan.
-
-\- Persentase kontribusi nilai penjualan.
-
-\- Peringkat produk berdasarkan nilai penjualan.
+- Jumlah baris item penjualan.
+- Jumlah nota penjualan.
+- Jumlah unit terjual.
+- Nilai penjualan produk.
+- Persentase kontribusi volume penjualan.
+- Persentase kontribusi nilai penjualan.
+- Peringkat produk berdasarkan nilai penjualan.
 
 
 
@@ -285,7 +273,7 @@ Lisensi tersebut berlaku pada dataset sumber dan tidak secara otomatis menetapka
 
 
 
-\### 4.4 Distribusi Data Awal
+### 4.4 Distribusi Data Awal
 
 
 
@@ -614,13 +602,10 @@ pip install pandas matplotlib jupyter
 
 
 
-1\. Unduh dataset Global Fashion Retail Sales melalui Kaggle.
-
-2\. Ekstrak dataset.
-
-3\. Ambil file transactions.csv.
-
-4\. Masukkan file tersebut ke folder data.
+1. Unduh dataset Global Fashion Retail Sales melalui Kaggle.
+2. Ekstrak dataset.
+3. Ambil file transactions.csv.
+4. Masukkan file tersebut ke folder data.
 
 
 
@@ -1561,17 +1546,12 @@ Notebook menggunakan hasil agregasi CSV dari folder data/export.
 
 Visualisasi yang dihasilkan:
 
-1\. Sepuluh produk dengan nilai penjualan tertinggi.
-
-2\. Sepuluh produk dengan volume penjualan tertinggi.
-
-3\. Tren nilai penjualan bulanan.
-
-4\. Rata-rata penjualan harian per bulan.
-
-5\. Penjualan bersih antar toko.
-
-6\. Rasio unit retur antar toko.
+1. Sepuluh produk dengan nilai penjualan tertinggi.
+2. Sepuluh produk dengan volume penjualan tertinggi.
+3. Tren nilai penjualan bulanan.
+4. Rata-rata penjualan harian per bulan.
+5. Penjualan bersih antar toko.
+6. Rasio unit retur antar toko.
 
 Seluruh grafik ditampilkan langsung di dalam notebook tanpa menyimpan file gambar secara terpisah.
 
@@ -1635,23 +1615,15 @@ Hasil numerik terperinci, tabel, grafik, dan interpretasi tersedia dalam noteboo
 
 ## 20. Keterbatasan Proyek
 
-1\. Dataset merupakan data sintetis sehingga hasil analisis tidak dapat langsung digeneralisasikan sebagai kondisi perusahaan ritel nyata.
-
-2\. Analisis menggunakan file transaksi tanpa penggabungan tabel produk, pelanggan, pegawai, atau toko.
-
-3\. Produk dan toko diidentifikasi menggunakan Product\_ID dan Store\_ID.
-
-4\. Perbedaan mata uang tidak dikonversi karena tidak tersedia data nilai tukar yang digunakan dalam proyek.
-
-5\. Pengulangan identitas retur yang tidak dapat dipastikan statusnya berpotensi memengaruhi estimasi volume dan nilai retur.
-
-6\. Rasio unit retur merupakan rasio agregat, bukan probabilitas pengembalian suatu barang yang telah terjual.
-
-7\. Periode Maret 2025 tidak mencakup satu bulan penuh.
-
-8\. Klaster dijalankan pada lingkungan lokal menggunakan satu DataNode dan satu Spark Worker sehingga belum merepresentasikan infrastruktur produksi berskala besar.
-
-9\. Proses ingest, preprocessing, analisis, dan visualisasi dijalankan secara bertahap melalui perintah manual.
+1. Dataset merupakan data sintetis sehingga hasil analisis tidak dapat langsung digeneralisasikan sebagai kondisi perusahaan ritel nyata.
+2. Analisis menggunakan file transaksi tanpa penggabungan tabel produk, pelanggan, pegawai, atau toko.
+3. Produk dan toko diidentifikasi menggunakan Product\_ID dan Store\_ID.
+4. Perbedaan mata uang tidak dikonversi karena tidak tersedia data nilai tukar yang digunakan dalam proyek.
+5. Pengulangan identitas retur yang tidak dapat dipastikan statusnya berpotensi memengaruhi estimasi volume dan nilai retur.
+6. Rasio unit retur merupakan rasio agregat, bukan probabilitas pengembalian suatu barang yang telah terjual.
+7. Periode Maret 2025 tidak mencakup satu bulan penuh.
+8. Klaster dijalankan pada lingkungan lokal menggunakan satu DataNode dan satu Spark Worker sehingga belum merepresentasikan infrastruktur produksi berskala besar.
+9. Proses ingest, preprocessing, analisis, dan visualisasi dijalankan secara bertahap melalui perintah manual.
 
 ## 21. Menghentikan Klaster
 
@@ -1709,63 +1681,37 @@ Hasil tersebut divisualisasikan melalui Jupyter Notebook untuk memberikan inform
 
 
 
-1\. Global Fashion Retail Sales — Kaggle.
-
-
+1. Global Fashion Retail Sales — Kaggle.
 
 &#x20;  https://www.kaggle.com/datasets/ricgomes/global-fashion-retail-sales
 
-
-
-2\. Creative Commons Attribution 4.0 International.
-
-
+2. Creative Commons Attribution 4.0 International.
 
 &#x20;  https://creativecommons.org/licenses/by/4.0/
 
-
-
-3\. Apache Hadoop Documentation.
-
-
+3. Apache Hadoop Documentation.
 
 &#x20;  https://hadoop.apache.org/docs/r3.4.2/
 
-
-
-4\. Apache Spark Documentation.
-
-
+4. Apache Spark Documentation.
 
 &#x20;  https://spark.apache.org/docs/3.5.9/
 
 
 
-5\. Apache Parquet.
-
-
+5. Apache Parquet.
 
 &#x20;  https://parquet.apache.org/
 
-
-
-6\. Docker Documentation.
-
-
+6. Docker Documentation.
 
 &#x20;  https://docs.docker.com/
 
-
-
-7\. Jupyter Notebook.
-
-
+7. Jupyter Notebook.
 
 &#x20;  https://jupyter.org/
 
-
-
-\---
+---
 
 Proyek Ujian Akhir Semester Analisis Big Data
 
