@@ -1,89 +1,166 @@
-# Analisis Pola Penjualan dan Retur pada Sektor Ritel Fashion Menggunakan Hadoop dan Apache Spark
 
-Nama Anggota Kelompok :
-- Firda Zahira Safa
-- Geonisrina Alsyaifi Salsabila
-- Mutira Restu Aulya
-- Bernicca Olivia Sulivani
 
-## 1. Deskripsi Proyek
+\# Analisis Pola Penjualan dan Retur pada Sektor Ritel Fashion Menggunakan Hadoop dan Apache Spark
+
+
+
+\## 1. Deskripsi Proyek
+
+
 
 Proyek ini dikembangkan untuk memenuhi tugas Ujian Akhir Semester (UAS) mata kuliah Analisis Big Data, Program Studi S1 Sains Data, Fakultas Matematika dan Ilmu Pengetahuan Alam, Universitas Negeri Surabaya.
 
+
+
 Proyek ini menerapkan teknologi Big Data untuk mengolah dan menganalisis dataset Global Fashion Retail Sales yang terdiri atas lebih dari enam juta baris item transaksi penjualan dan retur.
+
+
 
 Apache Hadoop digunakan sebagai infrastruktur penyimpanan dan pemrosesan data terdistribusi melalui Hadoop Distributed File System (HDFS), YARN, dan MapReduce. Apache Spark digunakan untuk melakukan preprocessing, transformasi data, serta analisis bisnis menggunakan Spark SQL dan Spark DataFrame.
 
+
+
 Hasil analisis disimpan dalam format Parquet dan CSV, kemudian divisualisasikan menggunakan Jupyter Notebook untuk menghasilkan informasi mengenai kontribusi produk, tren penjualan, kinerja toko, dan rasio retur.
+
+
 
 Seluruh infrastruktur dijalankan menggunakan Docker Compose.
 
-## 2. Tujuan Proyek
 
-1. Mengimplementasikan klaster Hadoop dan Apache Spark menggunakan Docker Compose.
-2. Melakukan ingest dataset berukuran besar ke HDFS.
-3. Mengimplementasikan MapReduce pada dataset transaksi ritel fashion.
-4. Melakukan preprocessing dan pembersihan data menggunakan Apache Spark.
-5. Menganalisis pola penjualan dan retur menggunakan Spark SQL dan Spark DataFrame.
-6. Menyimpan hasil pemrosesan menggunakan format Parquet.
-7. Menghasilkan visualisasi dan wawasan bisnis berdasarkan hasil analisis.
 
-## 3. Pertanyaan Bisnis
+\## 2. Tujuan Proyek
 
-### Business Question 1 — Kontribusi Produk
+
+
+1\. Mengimplementasikan klaster Hadoop dan Apache Spark menggunakan Docker Compose.
+
+2\. Melakukan ingest dataset berukuran besar ke HDFS.
+
+3\. Mengimplementasikan MapReduce pada dataset transaksi ritel fashion.
+
+4\. Melakukan preprocessing dan pembersihan data menggunakan Apache Spark.
+
+5\. Menganalisis pola penjualan dan retur menggunakan Spark SQL dan Spark DataFrame.
+
+6\. Menyimpan hasil pemrosesan menggunakan format Parquet.
+
+7\. Menghasilkan visualisasi dan wawasan bisnis berdasarkan hasil analisis.
+
+
+
+\## 3. Pertanyaan Bisnis
+
+
+
+\### Business Question 1 — Kontribusi Produk
+
+
 
 Bagaimana kontribusi setiap produk terhadap volume dan nilai penjualan ritel fashion berdasarkan mata uang transaksi?
 
+
+
 Metode: Spark SQL.
+
+
 
 Indikator analisis:
 
-- Jumlah baris item penjualan.
-- Jumlah nota penjualan.
-- Jumlah unit terjual.
-- Nilai penjualan produk.
-- Persentase kontribusi volume penjualan.
-- Persentase kontribusi nilai penjualan.
-- Peringkat produk berdasarkan nilai penjualan.
 
-### Business Question 2 — Tren Penjualan
+
+\- Jumlah baris item penjualan.
+
+\- Jumlah nota penjualan.
+
+\- Jumlah unit terjual.
+
+\- Nilai penjualan produk.
+
+\- Persentase kontribusi volume penjualan.
+
+\- Persentase kontribusi nilai penjualan.
+
+\- Peringkat produk berdasarkan nilai penjualan.
+
+
+
+\### Business Question 2 — Tren Penjualan
+
+
 
 Bagaimana tren penjualan ritel fashion berdasarkan waktu, serta kapan periode penjualan tertinggi terjadi?
 
+
+
 Metode: Spark DataFrame.
+
+
 
 Indikator analisis:
 
-- Tren penjualan harian.
-- Tren penjualan bulanan.
-- Jumlah unit terjual.
-- Nilai penjualan dan retur.
-- Penjualan bersih.
-- Hari dengan nilai penjualan tertinggi.
-- Bulan dengan rata-rata penjualan harian tertinggi.
 
-### Business Question 3 — Kinerja Toko dan Retur
+
+\- Tren penjualan harian.
+
+\- Tren penjualan bulanan.
+
+\- Jumlah unit terjual.
+
+\- Nilai penjualan dan retur.
+
+\- Penjualan bersih.
+
+\- Hari dengan nilai penjualan tertinggi.
+
+\- Bulan dengan rata-rata penjualan harian tertinggi.
+
+
+
+\### Business Question 3 — Kinerja Toko dan Retur
+
+
 
 Bagaimana perbandingan kinerja penjualan dan tingkat retur antar toko ritel fashion?
 
+
+
 Metode: Spark DataFrame.
+
+
 
 Indikator analisis:
 
-- Jumlah nota penjualan.
-- Jumlah ID retur unik.
-- Jumlah unit terjual.
-- Jumlah unit retur.
-- Nilai penjualan.
-- Nilai retur.
-- Penjualan bersih.
-- Rasio unit retur.
-- Rasio nilai retur.
-- Peringkat toko berdasarkan penjualan bersih.
 
-## 4. Sumber dan Deskripsi Dataset
 
-### 4.1 Identitas Dataset
+\- Jumlah nota penjualan.
+
+\- Jumlah ID retur unik.
+
+\- Jumlah unit terjual.
+
+\- Jumlah unit retur.
+
+\- Nilai penjualan.
+
+\- Nilai retur.
+
+\- Penjualan bersih.
+
+\- Rasio unit retur.
+
+\- Rasio nilai retur.
+
+\- Peringkat toko berdasarkan penjualan bersih.
+
+
+
+\## 4. Sumber dan Deskripsi Dataset
+
+
+
+\### 4.1 Identitas Dataset
+
+
 
 | Keterangan | Informasi |
 
@@ -125,42 +202,81 @@ Indikator analisis:
 
 | Tanggal pengunduhan | 11 Desember 2026 |
 
+
+
 Sumber dataset:
+
+
 
 https://www.kaggle.com/datasets/ricgomes/global-fashion-retail-sales
 
+
+
 Lisensi:
+
+
 
 https://creativecommons.org/licenses/by/4.0/
 
+
+
 Dataset merupakan data sintetis yang dirancang untuk merepresentasikan aktivitas transaksi penjualan dan retur pada sektor ritel fashion.
+
+
 
 Proyek ini menggunakan file transactions.csv secara langsung dari dataset sumber tanpa melakukan penggandaan data untuk memenuhi ketentuan ukuran Big Data.
 
-### 4.2 Lisensi dan Atribusi
+
+
+\### 4.2 Lisensi dan Atribusi
+
+
 
 Dataset menggunakan lisensi Creative Commons Attribution 4.0 International (CC BY 4.0).
 
+
+
 Lisensi tersebut memperbolehkan penggunaan, penyalinan, distribusi, serta modifikasi dataset dengan tetap memberikan atribusi kepada kreator asli, menyertakan tautan lisensi, dan menjelaskan perubahan yang dilakukan.
+
+
 
 Atribusi dataset:
 
+
+
 Global Fashion Retail Sales oleh Ric. G. (ricgomes), diperoleh melalui Kaggle pada 11 Desember 2026, dengan lisensi Creative Commons Attribution 4.0 International.
+
+
 
 Perubahan terhadap dataset dalam proyek ini meliputi:
 
-- Standarisasi nama kolom.
-- Konversi tipe data.
-- Penanganan missing value.
-- Penghapusan duplikasi identik.
-- Validasi data tidak wajar.
-- Penambahan atribut waktu.
-- Konversi data bersih menjadi Parquet.
-- Agregasi untuk analisis bisnis.
+
+
+\- Standarisasi nama kolom.
+
+\- Konversi tipe data.
+
+\- Penanganan missing value.
+
+\- Penghapusan duplikasi identik.
+
+\- Validasi data tidak wajar.
+
+\- Penambahan atribut waktu.
+
+\- Konversi data bersih menjadi Parquet.
+
+\- Agregasi untuk analisis bisnis.
+
+
 
 Lisensi tersebut berlaku pada dataset sumber dan tidak secara otomatis menetapkan lisensi untuk kode program proyek.
 
-### 4.3 Data Dictionary
+
+
+\### 4.3 Data Dictionary
+
+
 
 | Kolom | Tipe Data | Deskripsi |
 
@@ -204,7 +320,11 @@ Lisensi tersebut berlaku pada dataset sumber dan tidak secara otomatis menetapka
 
 | Invoice Total | Numerik | Total nilai dalam nota transaksi |
 
-### 4.4 Distribusi Data Awal
+
+
+\### 4.4 Distribusi Data Awal
+
+
 
 | Jenis Transaksi | Jumlah Baris |
 
@@ -216,9 +336,15 @@ Lisensi tersebut berlaku pada dataset sumber dan tidak secara otomatis menetapka
 
 | Total | 6.416.827 |
 
+
+
 Satu baris data merepresentasikan satu catatan item transaksi, bukan satu nota transaksi secara keseluruhan.
 
-## 5. Teknologi yang Digunakan
+
+
+\## 5. Teknologi yang Digunakan
+
+
 
 | Teknologi | Fungsi |
 
@@ -256,9 +382,15 @@ Satu baris data merepresentasikan satu catatan item transaksi, bukan satu nota t
 
 | GitHub | Dokumentasi dan penyimpanan kode proyek |
 
-## 6. Arsitektur Sistem
 
-### 6.1 Alur Pemrosesan Data
+
+\## 6. Arsitektur Sistem
+
+
+
+\### 6.1 Alur Pemrosesan Data
+
+
 
 ```mermaid
 
@@ -298,7 +430,11 @@ flowchart TD
 
 ```
 
-### 6.2 Komponen Klaster
+
+
+\### 6.2 Komponen Klaster
+
+
 
 | Container | Fungsi |
 
@@ -316,9 +452,15 @@ flowchart TD
 
 | spark-worker | Menjalankan pemrosesan Spark |
 
+
+
 Klaster terdiri atas enam container yang berjalan dalam jaringan Docker Compose.
 
-### 6.3 Web Interface
+
+
+\### 6.3 Web Interface
+
+
 
 | Layanan | Alamat |
 
@@ -332,7 +474,11 @@ Klaster terdiri atas enam container yang berjalan dalam jaringan Docker Compose.
 
 | Spark Worker | http://localhost:8081 |
 
+
+
 Spark Master menggunakan alamat internal:
+
+
 
 ```text
 
@@ -340,7 +486,11 @@ spark://spark-master:7077
 
 ```
 
+
+
 HDFS menggunakan alamat internal:
+
+
 
 ```text
 
@@ -348,7 +498,11 @@ hdfs://namenode:8020
 
 ```
 
-## 7. Struktur Folder Proyek
+
+
+\## 7. Struktur Folder Proyek
+
+
 
 ```text
 
@@ -438,24 +592,45 @@ UAS-ABD-Fashion-Retail/
 
 ```
 
+
+
 Struktur tersebut merupakan struktur kerja lokal setelah proses ingest, preprocessing, analisis, dan ekspor selesai.
+
+
 
 File transaksi mentah dan cadangan Parquet berukuran besar tidak disertakan dalam repository GitHub. Dataset mentah dapat diperoleh melalui sumber Kaggle yang telah dicantumkan.
 
-## 8. Persiapan Lingkungan
 
-### 8.1 Prasyarat
+
+\## 8. Persiapan Lingkungan
+
+
+
+\### 8.1 Prasyarat
+
+
 
 Pastikan perangkat telah memiliki:
 
-- Docker Desktop.
-- Docker Compose.
-- Python 3.
-- Jupyter Notebook.
-- Pandas.
-- Matplotlib.
+
+
+\- Docker Desktop.
+
+\- Docker Compose.
+
+\- Python 3.
+
+\- Jupyter Notebook.
+
+\- Pandas.
+
+\- Matplotlib.
+
+
 
 Pemeriksaan Docker:
+
+
 
 ```cmd
 
@@ -465,7 +640,11 @@ docker compose version
 
 ```
 
+
+
 Instalasi library Python apabila belum tersedia:
+
+
 
 ```cmd
 
@@ -473,14 +652,25 @@ pip install pandas matplotlib jupyter
 
 ```
 
-### 8.2 Persiapan Dataset
 
-1. Unduh dataset Global Fashion Retail Sales melalui Kaggle.
-2. Ekstrak dataset.
-3. Ambil file transactions.csv.
-4. Masukkan file tersebut ke folder data.
+
+\### 8.2 Persiapan Dataset
+
+
+
+1\. Unduh dataset Global Fashion Retail Sales melalui Kaggle.
+
+2\. Ekstrak dataset.
+
+3\. Ambil file transactions.csv.
+
+4\. Masukkan file tersebut ke folder data.
+
+
 
 Lokasi dataset:
+
+
 
 ```text
 
@@ -488,9 +678,15 @@ data/transactions.csv
 
 ```
 
-### 8.3 Masuk ke Folder Proyek
+
+
+\### 8.3 Masuk ke Folder Proyek
+
+
 
 Buka Command Prompt pada direktori proyek.
+
+
 
 ```cmd
 
@@ -498,13 +694,23 @@ cd C:\\Users\\User\\UAS-ABD-Fashion-Retail
 
 ```
 
+
+
 Sesuaikan lokasi tersebut apabila proyek disimpan pada direktori yang berbeda.
 
-## 9. Audit Dataset
+
+
+\## 9. Audit Dataset
+
+
 
 Audit dataset dilakukan menggunakan Python dan Pandas dengan pembacaan data secara bertahap menggunakan chunksize.
 
+
+
 Jalankan:
+
+
 
 ```cmd
 
@@ -512,18 +718,33 @@ python jobs\\audit\_dataset.py
 
 ```
 
+
+
 Audit dilakukan untuk mengetahui:
 
-- Jumlah baris dan kolom.
-- Ukuran dataset.
-- Missing value.
-- Distribusi jenis transaksi.
-- Distribusi mata uang.
-- Periode transaksi.
+
+
+\- Jumlah baris dan kolom.
+
+\- Ukuran dataset.
+
+\- Missing value.
+
+\- Distribusi jenis transaksi.
+
+\- Distribusi mata uang.
+
+\- Periode transaksi.
+
+
 
 Hasil audit menunjukkan dataset memiliki 6.416.827 baris dan 19 kolom.
 
+
+
 Missing value ditemukan pada dua atribut berikut:
+
+
 
 | Kolom | Missing Value | Persentase |
 
@@ -533,11 +754,19 @@ Missing value ditemukan pada dua atribut berikut:
 
 | Color | 4.350.783 | 67,8027% |
 
+
+
 Sebanyak 17 atribut lainnya tidak memiliki missing value berdasarkan audit awal.
 
-## 10. Menjalankan Klaster Docker
+
+
+\## 10. Menjalankan Klaster Docker
+
+
 
 Jalankan seluruh layanan menggunakan satu perintah:
+
+
 
 ```cmd
 
@@ -545,7 +774,11 @@ docker compose up -d
 
 ```
 
+
+
 Periksa status container:
+
+
 
 ```cmd
 
@@ -553,9 +786,15 @@ docker compose ps
 
 ```
 
+
+
 Pastikan enam container berada dalam kondisi Up.
 
+
+
 Verifikasi HDFS:
+
+
 
 ```cmd
 
@@ -563,7 +802,11 @@ docker compose exec namenode hdfs dfsadmin -report
 
 ```
 
+
+
 Verifikasi YARN:
+
+
 
 ```cmd
 
@@ -571,7 +814,11 @@ docker compose exec resourcemanager yarn node -list
 
 ```
 
+
+
 Verifikasi Spark melalui:
+
+
 
 ```text
 
@@ -583,7 +830,9 @@ http://localhost:8080
 
 Pastikan Spark Worker terdaftar pada Spark Master.
 
-## 11. Ingest Dataset ke HDFS
+
+
+\## 11. Ingest Dataset ke HDFS
 
 
 
