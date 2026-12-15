@@ -1,0 +1,13 @@
+# Dataset mentah dari Kaggle (±805 MB) - unduh ulang dari sumbernya
+data/transactions.csv
+data/*.zip
+
+# Cadangan data bersih Parquet (±271 MB)
+data/clean/
+
+# File sementara
+.ipynb_checkpoints/
+__pycache__/
+*.crc
+.DS_Store
+Thumbs.db
